@@ -28,3 +28,11 @@ modeled a modular building:
 
 
 <img width="937" height="1097" alt="image" src="https://github.com/user-attachments/assets/baef44e7-1b90-469c-a37a-e126db95e742" />
+
+modeled a blockade bar:
+
+<img width="930" height="759" alt="image" src="https://github.com/user-attachments/assets/de5b3f32-ac11-49bb-ac7b-19f0348ae1e6" />
+
+modeled long bow:
+
+<img width="492" height="896" alt="image" src="https://github.com/user-attachments/assets/c3b6a79e-c9ad-4b62-804d-0cdb631791c2" />
