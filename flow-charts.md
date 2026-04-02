@@ -1,0 +1,7 @@
+rotation:
+
+shooting:
+
+spawning:
+
+upgrading:
