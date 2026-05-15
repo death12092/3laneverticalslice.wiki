@@ -48,3 +48,9 @@ draw increments
         else
 
             i = draw increments
+
+turning
+    get camera
+    get player input
+    call camera locate
+        rotate = turn by + or - 90 degrees
